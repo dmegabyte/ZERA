@@ -17,7 +17,6 @@
 
 # Выключенные сущности (*.off) и выбранный набор
 /AGENTS.md.off
-/chati-style.md.off
 /ZERA.md.off
 /core-rules.md.off
 /agents/*.off
